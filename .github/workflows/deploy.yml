@@ -34,8 +34,6 @@ jobs:
 
       - name: Build
         run: pnpm build
-        env:
-          PAGES_BASE: /${{ github.event.repository.name }}/
 
       - uses: actions/configure-pages@v6
 
