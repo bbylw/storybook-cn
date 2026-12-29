@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - "@fontsource/instrument-serif@6.0.0"
